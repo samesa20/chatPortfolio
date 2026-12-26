@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samesa20.github.io/chatProtfolio/sitemap.xml
