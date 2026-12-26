@@ -18,7 +18,7 @@ No build step or package installation is required.
 
 ## Publish
 
-GitHub Pages can publish this repository from the `main` branch and the root folder. The live site is expected at https://samesa20.github.io/chatProtfolio/ once Pages is enabled.
+GitHub Pages can publish this repository from the `main` branch and the root folder. The live site is expected at https://samesa20.github.io/chatPortfolio/ once Pages is enabled.
 
 ## Reuse
 
