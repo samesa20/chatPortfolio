@@ -6,8 +6,33 @@
 <meta name="theme-color" content="#080e1b">
 <title>Saffet Inan | Portfolio</title>
 <link rel="stylesheet" href="theme.css">
+
+
 </head>
 <body>
+<div class="ambient-bg" aria-hidden="true">
+  <div class="ambient-glow"></div>
+  <svg class="ambient-traces" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <defs><pattern id="traceGrid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#b9b1ed" stroke-opacity=".12"/></pattern></defs>
+    <rect width="1440" height="900" fill="url(#traceGrid)"/>
+    <g class="trace-lines" fill="none" stroke="#a9bde6" stroke-width="1.2">
+      <path d="M0 180h90l65 65h130l55 55h120"/>
+      <path d="M0 590h125l70-70h140l55-55h90"/>
+      <path d="M0 780h135l60-60h140l60-60h130"/>
+      <path d="M1440 150h-115l-65 65h-125l-50 50h-100"/>
+      <path d="M1440 490h-100l-65-65h-120l-60-60h-100"/>
+      <path d="M1440 775h-135l-65-65h-120l-55-55H960"/>
+    </g>
+    <g class="trace-pulses" fill="none" stroke="#c6b9ef" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 120">
+      <path d="M0 180h90l65 65h130l55 55h120"/>
+      <path d="M0 590h125l70-70h140l55-55h90"/>
+      <path d="M0 780h135l60-60h140l60-60h130"/>
+      <path d="M1440 150h-115l-65 65h-125l-50 50h-100"/>
+      <path d="M1440 490h-100l-65-65h-120l-60-60h-100"/>
+      <path d="M1440 775h-135l-65-65h-120l-55-55H960"/>
+    </g>
+  </svg>
+</div>
 <div class="progress" id="progress"></div>
 <header class="shell header">
   <a class="logo" href="#home" aria-label="Saffet Inan">SI<span>.</span></a>
@@ -27,7 +52,25 @@
     <p class="lead" data-i="lead"></p>
     <div class="actions"><a class="button primary" href="#projects"><span data-i="explore"></span> ↗</a><a class="button ghost" href="#contact" data-i="contact"></a></div>
   </div>
-  <div class="visual" role="img" aria-label="Animated blue digital sphere"><canvas id="sphere"></canvas><div class="visual-caption">S / I <span>●</span> DIGITAL SPACE</div></div>
+  <div class="visual studio-visual notebook-visual" aria-hidden="true">
+    <div class="studio-scene notebook-scene" id="studioScene">
+      <div class="notebook-page">
+        <div class="notebook-header"><span><i></i> Task.java</span><b>JAVA</b></div>
+        <div class="notebook-code">
+          <div><em>01</em><span class="code-purple">public record</span> <span class="code-blue">Task</span>(</div>
+          <div><em>02</em> &nbsp;String title,</div>
+          <div><em>03</em> &nbsp;boolean done</div>
+          <div><em>04</em>) {</div>
+          <div><em>05</em> &nbsp;<span class="code-purple">public</span> Task <span class="code-gold">markDone</span>() {</div>
+          <div><em>06</em> &nbsp;&nbsp;<span class="code-purple">return new</span> Task(title, true);</div>
+          <div><em>07</em> &nbsp;}</div>
+          <div><em>08</em>}</div>
+        </div>
+      </div>
+      <div class="notebook-output"><div><i></i> OUTPUT</div><code>Task[title=Portfolio,<br>&nbsp;done=true]</code></div>
+      <div class="notebook-note">Java · 01</div>
+    </div>
+  </div>
 </section>
 <div class="shell facts"><div><small data-i="education"></small><strong>Informatiker EFZ</strong></div><div><small data-i="company"></small><strong>Netstal Maschinen AG</strong></div><div><small data-i="focus"></small><strong>Frontend · Mobile · Games</strong></div></div>
 <section class="section" id="projects"><div class="shell">
