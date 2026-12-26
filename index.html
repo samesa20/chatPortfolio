@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080e1b">
+<title>Saffet Inan | Portfolio</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="shell header">
+  <a class="logo" href="#home" aria-label="Saffet Inan">SI<span>.</span></a>
+  <nav id="nav">
+    <a href="#projects" data-i="projects"></a><a href="#about" data-i="about"></a><a href="#contact" data-i="contact"></a>
+  </nav>
+  <div class="tools"><div class="languages" aria-label="Language">
+    <button data-lang="de">DE</button><button data-lang="en">EN</button><button data-lang="tr">TR</button>
+  </div><button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menü">☰</button></div>
+</header>
+<main>
+<section class="shell hero" id="home">
+  <div class="hero-copy">
+    <div class="status"><i></i><span data-i="status"></span></div>
+    <h1>Saffet <span>Inan.</span></h1>
+    <div class="role" data-i="role"></div>
+    <p class="lead" data-i="lead"></p>
+    <div class="actions"><a class="button primary" href="#projects"><span data-i="explore"></span> ↗</a><a class="button ghost" href="#contact" data-i="contact"></a></div>
+  </div>
+  <div class="visual" role="img" aria-label="Animated blue digital sphere"><canvas id="sphere"></canvas><div class="visual-caption">S / I <span>●</span> DIGITAL SPACE</div></div>
+</section>
+<div class="shell facts"><div><small data-i="education"></small><strong>Informatiker EFZ</strong></div><div><small data-i="company"></small><strong>Netstal Maschinen AG</strong></div><div><small data-i="focus"></small><strong>Frontend · Mobile · Games</strong></div></div>
+<section class="section" id="projects"><div class="shell">
+  <div class="section-head reveal"><div><div class="eyebrow">01 / <span data-i="selected"></span></div><h2 data-i="projects"></h2></div>
+  <a class="text-link" href="https://github.com/samesa20" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+  <p class="muted" data-i="projectIntro"></p>
+  <div id="projectGrid" class="project-grid" aria-live="polite"></div>
+  <button id="retry" class="button ghost" hidden data-i="retry"></button>
+</div></section>
+<section class="section" id="about"><div class="shell about-grid reveal">
+  <div><div class="eyebrow">02 / PROFILE</div><h2 data-i="about"></h2><p class="lead" data-i="bio"></p></div>
+  <div class="panel"><h3 data-i="skills"></h3><p class="muted" data-i="basics"></p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>C++</span><span>Java</span></div>
+  <h3 data-i="tools"></h3><div class="chips"><span>GitHub</span><span>GitLab</span><span>VS Code</span><span>PyCharm</span></div>
+  <div class="learning"><i></i><span data-i="learning"></span></div></div>
+</div></section>
+<section class="section" id="contact"><div class="shell contact-panel reveal">
+  <div><div class="eyebrow">03 / CONTACT</div><h2 data-i="contact"></h2><p class="muted" data-i="contactText"></p></div>
+  <div class="contact-actions"><a class="button primary" href="mailto:inansaffet3@gmail.com">E-Mail ↗</a><a class="button ghost" href="https://github.com/samesa20" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="button ghost" href="https://www.instagram.com/87_saffet_50/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+</div></section>
+</main>
+<footer class="shell"><span>© <span id="year"></span> Saffet Inan</span><a href="#home" data-i="top"></a></footer>
+<script src="app.js"></script>
+</body></html>
